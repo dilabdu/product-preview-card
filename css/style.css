@@ -1,0 +1,153 @@
+@import "./fonts.css";
+@import "./normalize.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+img {
+  display: flex;
+  object-fit: cover;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  width: 100vw;
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2eae2;
+  font-family: "Montserrat",serif;
+}
+
+.container {
+  margin-left: 32px;
+}
+
+.main {
+  top: 175px;
+  left: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  width: 600px;
+  height: 450px;
+  background-color: #ffffff;
+  border-radius: 10px;
+} 
+
+.card__image {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+} 
+.card__img {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+} 
+
+.card__info {
+  display: flex;
+  flex-direction: column;
+} 
+
+.card__info_suptitle {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 5px;
+  color: #6c7289;
+  padding-top: 32px;
+  margin-bottom: 20px;
+}
+
+.card__info_title {
+  font-family: "Fraunces", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 32px;
+  line-height: 32px;
+  color: #1c232b;
+  height:96px;
+  margin-bottom: 24px;
+}
+
+.card__info_description {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 23px;
+  width: 236px;
+  height: 96px;
+  margin-bottom: 29px;
+}
+
+.card__price {
+  display: flex;
+  justify-content: start;
+}
+
+.card__info_new-price {
+  font-family: "Fraunces";
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+  color: #3d8168;
+  margin-right: 19px;
+}
+
+.card__info_old-price {
+  display: flex;
+  font-size: 13px;
+  line-height: 23px;
+  text-decoration: line-through;
+  color: #6c7289;
+  align-items: center;
+}
+
+.card__btn {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 236px;
+  height: 48px;
+  background-color: #3d8168;
+  border-radius: 8px;
+}
+
+.card__btn:hover{
+  background-color: #1a4032;
+}
+
+.card__btn:active{
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+}
+
+.card__btn_img {
+  color: #ffffff;
+  margin-right: 11px;
+}
+
+.card__btn_btn {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  color: #ffffff;
+}
